@@ -22,6 +22,10 @@ keystore.properties
 /.kotlin/
 *.md
 !/README.md
+!linuxdo-direct/README.md
+linuxdo-direct/build/
+linuxdo-direct/*.exe
+linuxdo-direct/*.log
 /待办功能备忘.md
 *.txt
 *.doc
